@@ -1,20 +1,41 @@
+// class Solution {
+// public:
+//     int climbStairs(int n) {
+//         if(n<=2) return n;
+//         int prevval1=1;
+//         int prevval2=2;
+//         int currval=0;
+//         for(int i=3;i<n+1;++i) {
+//             currval=prevval1 + prevval2;
+
+//             prevval1=prevval2;
+//             prevval2=currval;
+//         }
+
+//         return prevval2;
+//     }
+// };
+
+
 class Solution {
 public:
     int climbStairs(int n) {
         if(n<=2) return n;
-        int prevval1=1;
-        int prevval2=2;
-        int currval=0;
-        for(int i=3;i<n+1;++i) {
-            currval=prevval1 + prevval2;
+        int twoStepsBack=1;
+        int oneStepBack=2;
 
-            prevval1=prevval2;
-            prevval2=currval;
+        for(int i=3;i<n+1;++i) {
+            int currentStep=oneStepBack + twoStepsBack;
+            twoStepsBack=oneStepBack;
+            oneStepBack=currentStep;
         }
 
-        return prevval2;
+        return oneStepBack;
     }
 };
+
+
+
 
 
 // class Solution {
