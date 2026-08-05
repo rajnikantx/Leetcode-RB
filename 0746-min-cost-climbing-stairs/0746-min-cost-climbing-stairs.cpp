@@ -18,3 +18,4 @@ public:
 
 // what i missed?
 // at start i can jump to both 0th step and 1st step for free
+// question is asking that i can start either from 0th step or 1st step
