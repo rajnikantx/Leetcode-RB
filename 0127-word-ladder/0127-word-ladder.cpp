@@ -1,30 +1,29 @@
 class Solution {
 public:
     int ladderLength(string beginWord, string endWord, vector<string>& wordList) {
-        unordered_set<string> wordSet(wordList.begin(), wordList.end());
-        if (!wordSet.count(endWord)) return 0;
+        int n= beginWord.size();
+
+        unordered_set<string> st(wordList.begin(), wordList.end());
+        if(!st.count(endWord)) return 0;
 
         queue<pair<string, int>> q;
         q.push({beginWord, 1});
 
-        while (!q.empty()) {
-            auto [word, steps] = q.front();
+        while(!q.empty()) {
+            auto [word, distance]= q.front();
             q.pop();
+            if(word==endWord) return distance;
 
-            if (word == endWord) return steps;
-
-            for (int i = 0; i < word.size(); ++i) {
-                char originalChar = word[i];
-
-                for (char c = 'a'; c <= 'z'; ++c) {
-                    word[i] = c;
-
-                    if (wordSet.count(word)) {
-                        wordSet.erase(word);
-                        q.push({word, steps + 1});
+            for(int i=0;i<word.size();++i) {
+                char originalchar= word[i];
+                for(char c='a';c<='z';++c) {
+                    word[i]=c;
+                    if(st.count(word)) {
+                        q.push({word, distance+1});
+                        st.erase(word);
                     }
                 }
-                word[i] = originalChar;
+                word[i]= originalchar; // When you don't reset it, that changed character stays there and ruins the word when the outer loop moves on to test the next character position.
             }
         }
 
