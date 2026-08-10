@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajnikantx/Leetcode-RB/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rajnikantx/Leetcode-RB/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/rajnikantx/Leetcode-RB/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/rajnikantx/Leetcode-RB/tree/master/0127-word-ladder) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/rajnikantx/Leetcode-RB/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/rajnikantx/Leetcode-RB/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rajnikantx/Leetcode-RB/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/rajnikantx/Leetcode-RB/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
@@ -213,4 +217,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rajnikantx/Leetcode-RB/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
