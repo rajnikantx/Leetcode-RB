@@ -27,6 +27,8 @@ public:
 /*
 APPROACHES:-
 a. sliding window: T=O(n) , S=O(1)
+b. 2 pointer: sliding windown works on the principle of 2 pointers
+
 */
 
 /*
