@@ -52,5 +52,6 @@ ERROR:-
 a. i didn't check whether oddidx and evenidx is less than n or not.
 b. using 3 separate if gives error while else with if dont. -> With three separate if statements, all three run sequentially in every loop cycle. it tries to access the index without validation the outer while loop.
 c. why else is working without condition. -> else works when both above dont works, means that thery both are at incorrect idx.
-d. using while within while is better than if within while
+d. using while within while is better than if within while , due to fewer loops.
+e. checking whether index is within bound or not is crucial.
 */
