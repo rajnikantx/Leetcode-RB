@@ -4,9 +4,16 @@ public:
         int left=0;
         int vowel_count=0;
         int ans=0;
+
         for(int right=0;right<s.size();++right) {
-            if(s[right] == 'a' || s[right] == 'b' || s[right] == 'c' ) vowel_count++;
-            if(right-left+1 == k) {
+            if(s[right] == 'a' || s[right] == 'e' || s[right] == 'i' || s[right] == 'o' || s[right] == 'u') {
+                vowel_count++;
+            }
+
+            if(right-left+1 > k) {
+                if(s[left] == 'a' || s[left] == 'e' || s[left] == 'i' || s[left] == 'o' || s[left] == 'u') {
+                    vowel_count--;
+                }
                 left++;
             }
 
@@ -19,6 +26,5 @@ public:
 
 /*
 APPROACHES:-
-a. sliding window
-
+a. sliding window: T=O(n) , S=O(1)
 */
