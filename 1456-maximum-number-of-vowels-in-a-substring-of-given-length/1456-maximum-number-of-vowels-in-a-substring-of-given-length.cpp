@@ -28,3 +28,7 @@ public:
 APPROACHES:-
 a. sliding window: T=O(n) , S=O(1)
 */
+
+/*
+a. can also be solved using == instead of >, 
+*/
