@@ -1,5 +1,5 @@
 class Solution {
-// BOTTOM UP
+//  TOP DOWN
 /*
 MISTAKES:-
 i added 1 along with returning , but i should only add with take, as it is not added in skip, we can add to return if it is added to all the choices
