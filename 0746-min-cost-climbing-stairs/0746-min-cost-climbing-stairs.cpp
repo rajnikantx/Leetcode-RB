@@ -1,5 +1,12 @@
 // class Solution {
-//     // BOTTOM UP
+// // BOTTOM UP
+// /*
+// what i missed?
+// at start i can jump to both 0th step and 1st step for free
+// question is asking that i can start either from 0th step or 1st step
+
+// what does dp[i] indicates? -> steps taken to react till index i
+// */
 // public:
 //     int minCostClimbingStairs(vector<int>& cost) {
 //         int n=cost.size();
@@ -16,19 +23,15 @@
 //     }
 // };
 
-/*
-what i missed?
-at start i can jump to both 0th step and 1st step for free
-question is asking that i can start either from 0th step or 1st step
 
-what does dp[i] indicates? -> steps taken to react till index i
-
-*/
 
 
 
 // class Solution {
-//     // OPTIMIZED BOTTOM UP
+// // OPTIMIZED BOTTOM UP
+// /* 
+// what does current indicates? -> steps taken to react till index i
+// */
 // public:
 //     int minCostClimbingStairs(vector<int>& cost) {
 //         int n= cost.size();
@@ -45,9 +48,7 @@ what does dp[i] indicates? -> steps taken to react till index i
 //         return current;
 //     }
 // };
-/* 
-what does current indicates? -> steps taken to react till index i
-*/
+
 
 
 class Solution {
@@ -57,7 +58,7 @@ public:
         int n= cost.size();
         vector<int> memo(n+1, -1);
 
-        return min(dfs(cost,0, memo), dfs(cost, 1, memo));
+        return min(dfs(cost, 0, memo), dfs(cost, 1, memo));
     }
 
     int dfs(vector<int>& cost, int idx, vector<int>& memo) {
