@@ -1,3 +1,13 @@
+// class Solution {
+// // DFS
+// public:
+//     vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
+        
+//     }
+
+//     void dfs()
+// };
+
 /*
 LOGIC DOCUMENTATION:-
 using kahn to get the the node in dependency order
@@ -11,6 +21,10 @@ we didnt get the indegree of 'pre' , because course depends on pre.
 so we have to get indegree of those who is dependent on others.
 and adjacency list will be (pre-> course), instead of (course-> pre)
 In graph algorithms, an edge A->B means "A unlocks B" or "A must be done before B".
+
+we store in_degree of node who is dependent on other. (course dependent on pre)
+and, dependent nodes as its neighbour (pre), which contributes to its in_degree. 
+(pre is stored as neighbour of course, pre contributes to indegree of course, which sums up make total indegree count)
 */
 
 /*
@@ -24,6 +38,7 @@ a. pushing in queue before decreasing in_degree
 b. pushed in queue, even when its indegree is not zero
 */
 class Solution {
+// BFS- kahn's algo
 public:
     vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
         vector<vector<int>> adjList(numCourses);
