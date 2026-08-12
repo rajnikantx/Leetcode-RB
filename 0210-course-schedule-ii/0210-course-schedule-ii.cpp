@@ -1,39 +1,51 @@
-// class Solution {
-// // DFS
-// // DFS automatically provides the topological order because it uses a post-order processing strategy. This means a node is only added to the result stack after every single path leading out of it has been fully explored
-// public:
-//     vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
-//         vector<vector<int>> adjList(numCourses);
+class Solution {
+// DFS
+// DFS automatically provides the topological order because it uses a post-order processing strategy. This means a node is only added to the result stack after every single path leading out of it has been fully explored
+public:
+    vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
+        vector<vector<int>> adjList(numCourses);
 
-//         for(int i=0;i<prerequisites.size();++i) {
-//             int course= prerequisites[i][0];
-//             int pre= prerequisites[i][1];
+        for(int i = 0; i < prerequisites.size(); ++i) {
+            int course = prerequisites[i][0];
+            int pre = prerequisites[i][1];
 
-//             adjList[pre].push_back(course);
-//         }
+            adjList[pre].push_back(course);
+        }
 
-//         vector<bool> visited(numCourses);
+        vector<int> visited(numCourses, 0);
+        vector<int> result;
 
-//         for(int i=0;i<numCourses;++i) {
-//             if(!visited[i]) {
-//                 dfs(numCourses, i, adjList, visited);
-//             }
-//         }
+        for(int i = 0; i < numCourses; ++i) {
+            if(visited[i] == 0) {
+                if (dfs(numCourses, i, adjList, visited, result)) {
+                    return {}; 
+                }
+            }
+        }
 
+        reverse(result.begin(), result.end());
+        return result;
+    }
 
-//     }
+    bool dfs(int numCourses, int node, vector<vector<int>>& adjList, vector<int>& visited, vector<int>& result) {
+        visited[node] = 1; 
 
-//     void dfs(int numCourses, int node, vector<vector<int>>& adjList, vecot<bool>& visited) {
-//         visited[node]= true;
+        for(int neighbor : adjList[node]) {
+            if(visited[neighbor] == 1) {
+                return true; 
+            }
+            if(visited[neighbor] == 0) {
+                if (dfs(numCourses, neighbor, adjList, visited, result)) {
+                    return true;
+                }
+            }
+        }
 
-//         for(int neighbor: adjList[node]) {
-//             if(!visited[neighbor]) {
-//                 visited[neighbor]= true;
-//                 dfs(numCourses, node, adjList, visited);
-//             }
-//         }
-//     }
-// };
+        visited[node] = 2; 
+        result.push_back(node); 
+        return false;
+    }
+};
 
 /*
 LOGIC DOCUMENTATION:-
@@ -64,50 +76,50 @@ IMPLEMENTATION MISTAKES:-
 a. pushing in queue before decreasing in_degree
 b. pushed in queue, even when its indegree is not zero
 */
-class Solution {
-// BFS- kahn's algo
-public:
-    vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
-        vector<vector<int>> adjList(numCourses);
-        vector<int> in_degree(numCourses);
+// class Solution {
+// // BFS- kahn's algo
+// public:
+//     vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
+//         vector<vector<int>> adjList(numCourses);
+//         vector<int> in_degree(numCourses);
 
-        for(int i=0;i<prerequisites.size();++i) {
-            int course= prerequisites[i][0];
-            int pre= prerequisites[i][1];
+//         for(int i=0;i<prerequisites.size();++i) {
+//             int course= prerequisites[i][0];
+//             int pre= prerequisites[i][1];
 
-            adjList[pre].push_back(course);
-            in_degree[course]++;
-        }
+//             adjList[pre].push_back(course);
+//             in_degree[course]++;
+//         }
 
-        vector<int> ans;
-        queue<int> q;
-        for(int i=0;i<numCourses;++i) {
-            if(in_degree[i] == 0) {
-                q.push(i);
-                ans.push_back(i);
-            }
-        }
+//         vector<int> ans;
+//         queue<int> q;
+//         for(int i=0;i<numCourses;++i) {
+//             if(in_degree[i] == 0) {
+//                 q.push(i);
+//                 ans.push_back(i);
+//             }
+//         }
 
-        while(!q.empty()){
-            int course= q.front();
-            q.pop();
+//         while(!q.empty()){
+//             int course= q.front();
+//             q.pop();
 
-            for(int neighbor: adjList[course]) {
-                if(!in_degree[neighbor]==0) { // Once in_degree[X] hits 0, that number will never appear as a neighbor ever again.
-                    in_degree[neighbor]--;
-                    if(in_degree[neighbor]==0) {
-                        q.push(neighbor);
-                        ans.push_back(neighbor);
-                    } 
-                }
-            }
-        }
+//             for(int neighbor: adjList[course]) {
+//                 if(!in_degree[neighbor]==0) { // Once in_degree[X] hits 0, that number will never appear as a neighbor ever again.
+//                     in_degree[neighbor]--;
+//                     if(in_degree[neighbor]==0) {
+//                         q.push(neighbor);
+//                         ans.push_back(neighbor);
+//                     } 
+//                 }
+//             }
+//         }
 
-        if(ans.size() != numCourses) return {};
+//         if(ans.size() != numCourses) return {};
 
-        return ans;
-    }
-};
+//         return ans;
+//     }
+// };
 
 
 // No, not necessarily. A topological order does not guarantee that adjacent nodes in the output list are connected by a direct path or edge in the graph. It only guarantees that dependencies are respected, not that the nodes form a single connected path.
