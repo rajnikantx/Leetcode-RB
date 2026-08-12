@@ -1,11 +1,38 @@
 // class Solution {
 // // DFS
+// // DFS automatically provides the topological order because it uses a post-order processing strategy. This means a node is only added to the result stack after every single path leading out of it has been fully explored
 // public:
 //     vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
-        
+//         vector<vector<int>> adjList(numCourses);
+
+//         for(int i=0;i<prerequisites.size();++i) {
+//             int course= prerequisites[i][0];
+//             int pre= prerequisites[i][1];
+
+//             adjList[pre].push_back(course);
+//         }
+
+//         vector<bool> visited(numCourses);
+
+//         for(int i=0;i<numCourses;++i) {
+//             if(!visited[i]) {
+//                 dfs(numCourses, i, adjList, visited);
+//             }
+//         }
+
+
 //     }
 
-//     void dfs()
+//     void dfs(int numCourses, int node, vector<vector<int>>& adjList, vecot<bool>& visited) {
+//         visited[node]= true;
+
+//         for(int neighbor: adjList[node]) {
+//             if(!visited[neighbor]) {
+//                 visited[neighbor]= true;
+//                 dfs(numCourses, node, adjList, visited);
+//             }
+//         }
+//     }
 // };
 
 /*
