@@ -31,7 +31,7 @@ class Solution {
 // OPTIMIZED BOTTOM UP
 /*
 dp[i] -> minimum no. of coins required to store exact amount i
-and for that amount, we need to traverse all the coins and consider those are smaller than i
+and for that amount, we need to traverse amount greater than coin
 
 // iterating amount for each coin
 */
