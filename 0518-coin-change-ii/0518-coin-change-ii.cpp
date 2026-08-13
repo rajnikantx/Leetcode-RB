@@ -1,30 +1,50 @@
 class Solution {
-// TOP DOWN
+//OPTIMIZED BOTTOM UP
+// dp[i] -> no. of combinations for amount [i] (update i  only once, iterate all coins) -> WRONG
+// dp[i] -> no. of combinations for coins till index i (update i for every coin, )
 public:
     int change(int amount, vector<int>& coins) {
-        int n = coins.size();
-        vector<vector<int>> memo(n, vector<int>(amount + 1, -1));
-        return dfs(amount, 0, coins, memo);
-    }
-
-    int dfs(int amount, int idx, vector<int>& coins, vector<vector<int>>& memo) {
-        if (amount == 0) return 1;
-        if (amount < 0 || idx >= coins.size()) return 0;
-
-        if (memo[idx][amount] != -1) return memo[idx][amount];
-
-        int take = dfs(amount - coins[idx], idx, coins, memo);
-        int skip = dfs(amount, idx + 1, coins, memo);
-
-        return memo[idx][amount] = take + skip;
+        vector<unsigned int> dp(amount + 1, 0);
+        dp[0] = 1; 
+        
+        for (int coin : coins) { 
+            for (int i = coin; i <= amount; ++i) {
+                dp[i] = dp[i] + dp[i - coin];
+            }
+        }
+        
+        return dp[amount];
     }
 };
 
 
 // class Solution {
+// // TOP DOWN
+// public:
+//     int change(int amount, vector<int>& coins) {
+//         int n = coins.size();
+//         vector<vector<int>> memo(n, vector<int>(amount + 1, -1));
+//         return dfs(amount, 0, coins, memo);
+//     }
+
+//     int dfs(int amount, int idx, vector<int>& coins, vector<vector<int>>& memo) {
+//         if (amount == 0) return 1;
+//         if (amount < 0 || idx >= coins.size()) return 0;
+
+//         if (memo[idx][amount] != -1) return memo[idx][amount];
+
+//         int take = dfs(amount - coins[idx], idx, coins, memo);
+//         int skip = dfs(amount, idx + 1, coins, memo);
+
+//         return memo[idx][amount] = take + skip;
+//     }
+// };
+
+
+// class Solution {
 // // BOTTOM UP
 // /*
-// dp[i] -> no. of coins needed for that amount till index i
+// dp[i][j] -> no. of combinations that make up amount j from coins till index i
 
 // int -> cause integer overflow, use unsigned int
 // */
