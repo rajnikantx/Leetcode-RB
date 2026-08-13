@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/rajnikantx/Leetcode-RB/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0084-largest-rectangle-in-histogram) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/rajnikantx/Leetcode-RB/tree/master/0075-sort-colors) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/rajnikantx/Leetcode-RB/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/rajnikantx/Leetcode-RB/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/rajnikantx/Leetcode-RB/tree/master/0127-word-ladder) |
 | [0402-remove-k-digits](https://github.com/rajnikantx/Leetcode-RB/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/rajnikantx/Leetcode-RB/tree/master/0127-word-ladder) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
