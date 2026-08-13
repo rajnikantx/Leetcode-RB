@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/rajnikantx/Leetcode-RB/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0084-largest-rectangle-in-histogram) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0045-jump-game-ii) |
 | [0402-remove-k-digits](https://github.com/rajnikantx/Leetcode-RB/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajnikantx/Leetcode-RB/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/rajnikantx/Leetcode-RB/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0042-trapping-rain-water) |
+| [0045-jump-game-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/rajnikantx/Leetcode-RB/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
