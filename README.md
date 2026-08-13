@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/rajnikantx/Leetcode-RB/tree/master/0638-shopping-offers) |
 | [0746-min-cost-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0746-min-cost-climbing-stairs) |
 | [0922-sort-array-by-parity-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0922-sort-array-by-parity-ii) |
+| [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/rajnikantx/Leetcode-RB/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajnikantx/Leetcode-RB/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0518-coin-change-ii) |
 | [0638-shopping-offers](https://github.com/rajnikantx/Leetcode-RB/tree/master/0638-shopping-offers) |
 | [0746-min-cost-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0746-min-cost-climbing-stairs) |
+| [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Sorting
 |  |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -245,4 +249,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/rajnikantx/Leetcode-RB/tree/master/0238-product-of-array-except-self) |
+| [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 <!---LeetCode Topics End-->
