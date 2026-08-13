@@ -8,11 +8,6 @@ for this, we need to proceed the nodes in kahn's order.
 since terminal those, which has no outgoing edges,
 we need to reverse the graph in order to find the safe node
 */
-#include <vector>
-#include <queue>
-#include <algorithm>
-
-using namespace std;
 
 class Solution { 
 public: 
@@ -33,6 +28,7 @@ public:
         for (int i = 0; i < total_nodes; ++i) { 
             if (reversed_in_degree[i] == 0) { 
                 safe_nodes_queue.push(i); 
+                // safe_nodes.push_back(i); // Kept inside the initial if block
             } 
         } 
         
@@ -48,6 +44,7 @@ public:
                 
                 if (reversed_in_degree[neighbor] == 0) { 
                     safe_nodes_queue.push(neighbor); 
+                    // safe_nodes.push_back(neighbor); // Kept inside the neighbor if block
                 } 
             } 
         } 
