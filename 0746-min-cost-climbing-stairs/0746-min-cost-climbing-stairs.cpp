@@ -6,6 +6,7 @@
 // question is asking that i can start either from 0th step or 1st step
 
 // what does dp[i] indicates? -> steps taken to react till index i
+// why its working, without initialization of dp with any number?
 // */
 // public:
 //     int minCostClimbingStairs(vector<int>& cost) {
@@ -66,10 +67,10 @@ public:
 
         if(memo[idx]!= -1) return memo[idx];
 
-        int step1= cost[idx] + dfs(cost, idx+1, memo);
-        int step2= cost[idx] + dfs(cost, idx+2, memo);
+        int step1= dfs(cost, idx+1, memo);
+        int step2= dfs(cost, idx+2, memo);
 
-        memo[idx]= min(step1, step2);
+        memo[idx]= cost[idx] + min(step1, step2);
 
         return memo[idx];
     }
