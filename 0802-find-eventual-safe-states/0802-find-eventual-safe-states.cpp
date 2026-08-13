@@ -7,6 +7,9 @@ for this, we need to proceed the nodes in kahn's order.
 
 since terminal those, which has no outgoing edges,
 we need to reverse the graph in order to find the safe node
+
+
+main principle is that instead of starting from a node and then look for safe node, we will start from safe or terminal node and then check which node's indegree becomes zero.
 */
 
 class Solution { 
