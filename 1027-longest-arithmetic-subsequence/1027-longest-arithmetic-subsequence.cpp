@@ -30,12 +30,12 @@ public:
     int longestArithSeqLength(vector<int>& nums) {
         int n= nums.size();
         if(n<=2) return n;
-        vector<vector<int>> dp(n, vector<int>(1001, 1));
+        vector<vector<int>> dp(n, vector<int>(1001, 1)); // dp[i][diff], i-> subsequence ending at index i, j-> difference possible from the index before i
         int offset= 500;
         int maxLength=0;
 
-        for(int i=0;i<n;++i) {
-            for(int j=0;j<=;++j) {
+        for(int i=0;i<n;++i) { // new element of subsequence
+            for(int j=0;j<i;++j) { // last element of subsequence
                 int diff= nums[i]-nums[j]+offset;
 
                 dp[i][diff]= dp[j][diff]+1;
