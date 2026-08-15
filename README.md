@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/rajnikantx/Leetcode-RB/tree/master/0198-house-robber) |
 | [0238-product-of-array-except-self](https://github.com/rajnikantx/Leetcode-RB/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajnikantx/Leetcode-RB/tree/master/0373-find-k-pairs-with-smallest-sums) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/rajnikantx/Leetcode-RB/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/rajnikantx/Leetcode-RB/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/rajnikantx/Leetcode-RB/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 ## Range Minimum/Maximum Query
@@ -269,4 +272,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/rajnikantx/Leetcode-RB/tree/master/0802-find-eventual-safe-states) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
