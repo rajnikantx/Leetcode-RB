@@ -1,66 +1,45 @@
-#include <vector>
-#include <queue>
-#include <algorithm>
+class Solution {
+public:
+    int networkDelayTime(vector<vector<int>>& times, int n, int k) {
+        vector<vector<pair<int, int>>> graph(n + 1);
+        for(int i = 0; i < times.size(); ++i) {
+            int source = times[i][0];
+            int target = times[i][1];
+            int time = times[i][2];
+            graph[source].push_back({target, time});
+        }
 
-using namespace std;
+        priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> pq;
+        vector<int> dist(n + 1, 1e9);
+        
+        dist[k] = 0;
+        pq.push({dist[k], k});
 
-class Solution { 
-public: 
-    int networkDelayTime(vector<vector<int>>& times, int n, int k) { 
-        // ❌ BUG FIX 1: Removed 'int n = times.size();' because it shadows 
-        // the function parameter 'n' (which is the total number of nodes).
+        while(!pq.empty()) {
+            auto [distance, node] = pq.top(); 
+            pq.pop();
 
-        // ❌ BUG FIX 2: Changed type from vector<pair<int,int>> to an adjacency list: vector<vector<pair<int, int>>>.
-        // Also changed size to 'n + 1' instead of 'n' because nodes are 1-indexed.
-        vector<vector<pair<int, int>>> graph(n + 1); 
-        
-        for(size_t i = 0; i < times.size(); ++i) { 
-            int source = times[i][0]; 
-            int target = times[i][1]; 
-            int time   = times[i][2]; 
-            graph[source].push_back({target, time}); 
-        } 
-        
-        priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> pq; 
-        
-        // ❌ BUG FIX 3: Changed 'q.push' to 'pq.push' to match the variable name declared above.
-        pq.push({0, k}); 
-        
-        // ❌ BUG FIX 4: Defined 'INF' locally since it was an undeclared constant.
-        const int INF = 1e9; 
-        vector<int> dist(n + 1, INF); 
-        dist[k] = 0; 
-        
-        while(!pq.empty()) { 
-            auto [currentTime, node] = pq.top(); 
-            pq.pop(); 
-            
-            // ❌ OPTIMIZATION FIX: Corrected condition logic to '>' or '<'. 
-            // If currentTime is larger than what we've already found, skip it.
-            if(currentTime > dist[node]) continue; 
-            
-            for(const auto& neighbor : graph[node]) { 
-                int target = neighbor.first; 
-                int time   = neighbor.second; 
-                
-                // ❌ BUG FIX 5: Changed 'weight' to 'time' to match your variable name defined above.
-                if(dist[node] + time < dist[target]) { 
-                    dist[target] = dist[node] + time; 
-                    pq.push({dist[target], target}); 
-                } 
-            } 
-        } 
-        
-        int maxDelay = 0; 
-        for (int i = 1; i <= n; ++i) { 
-            // ❌ BUG FIX 6 & 7: Changed return from string "-1;" to integer -1, 
-            // and added the missing closing semicolon.
-            if (dist[i] == INF) return -1; 
-            maxDelay = max(maxDelay, dist[i]); 
-        } 
-        
-        return maxDelay; 
-    } 
+            if (distance > dist[node]) continue; // distance and dist[node] won't be equal as in priority quque {dist[node], node} is pushed multiple times but dist[node] contain only the updated smallest value
+
+            for(auto& neighbor : graph[node]) {
+                int target = neighbor.first;
+                int time = neighbor.second;
+
+                if(distance + time < dist[target]) {
+                    dist[target] = distance + time;
+                    pq.push({dist[target], target});
+                }
+            }
+        }
+
+        int max_time = 0;
+        for(int i = 1; i <= n; ++i) {
+            if(dist[i] == 1e9) return -1;
+            max_time = max(max_time, dist[i]);
+        }
+
+        return max_time;
+    }
 };
 
 
