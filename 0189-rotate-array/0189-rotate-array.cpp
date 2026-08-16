@@ -22,28 +22,56 @@ Why it matters: If you write to idx immediately (your version), you're writing t
 // };
 
 
+// class Solution {
+// public:
+//     void rotate(vector<int>& nums, int k) {
+//         int n= nums.size();
+//         k %= n;
+//         if(k==0) return;
+
+//         int start= 0;
+//         int count= 0;
+
+//         while(count<n) {
+//             int idx= start;
+//             int temp= nums[start];
+
+//             do{
+//                 int next= (idx+k) % n;
+//                 int nextTemp= nums[next];
+//                 nums[next]= temp;
+//                 temp= nextTemp;
+//                 idx= next;
+//                 count++;
+//             } while(idx!= start);
+
+//             start++;
+//         }
+//     }
+// };
+
+
+
 class Solution {
 public:
     void rotate(vector<int>& nums, int k) {
-        int n= nums.size();
+        int n = nums.size();
         k %= n;
-        if(k==0) return;
+        if (k == 0) return;
 
-        int start= 0;
-        int count= 0;
+        int count = 0;
+        int start = 0;
 
-        while(count<n) {
-            int idx= start;
-            int temp= nums[start];
+        while (count < n) {
+            int idx = start;
+            int temp = nums[start];   // save original value before it's overwritten
 
-            do{
-                int next= (idx+k) % n;
-                int nextTemp= nums[next];
-                nums[next]= temp;
-                temp= nextTemp;
-                idx= next;
+            do {
+                int prev = (idx - k + n) % n;
+                nums[idx] = (prev == start) ? temp : nums[prev];
+                idx = prev;
                 count++;
-            } while(idx!= start);
+            } while (idx != start);
 
             start++;
         }
