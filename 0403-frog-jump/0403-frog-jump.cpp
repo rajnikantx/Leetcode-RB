@@ -1,33 +1,86 @@
 // class Solution {
-// // Dynamic Programming
-// // dp[i][j]= can it reach index i with j previous steps
 // public:
 //     bool canCross(vector<int>& stones) {
-//         int n = stones.size(); // FIX: Added missing variable definition
-//         if (n > 1 && stones[1] != 1) return false; // FIX: added edge case handling
+//         int n = stones.size();
+        
+//         // Edge Case 1: 1 stone means already at destination
+//         if (n == 1) return true;
+//         // Edge Case 2: First jump must be 1 unit to stone position 1
+//         if (stones[1] != 1) return false;
 
-//         vector<vector<bool>> dp(n, vector<bool> (n+2, false)); // FIX: Changed type to bool
-//         dp[1][1] = true;
+//         // dp[i][j] = can reach stone index 'i' using 'j' steps
+//         vector<vector<bool>> dp(n, vector<bool>(n + 2, false));
+//         dp[1][1] = true; // Base case: stone index 1 reached with 1 step
 
-//         for(int idx=2; idx<n; ++idx) { // FIX: Changed bounds to prevent out-of-bounds index n
-//             for(int steps=1; steps<=n; ++steps) {
-//                 if(stones[idx]-steps >= 0) {
-//                     auto it = find(stones.begin(), stones.end(), stones[idx]-steps);
-//                     if(it != stones.end()) {
-//                         int previous_idx = distance(stones.begin(), it);
-//                         dp[idx][steps] = dp[previous_idx][steps] || dp[previous_idx][steps-1] || dp[previous_idx][steps+1];
-//                     }
+//         for (int idx = 2; idx < n; ++idx) {
+//             for (int steps = 1; steps <= idx; ++steps) {
+//                 int target_pos = stones[idx] - steps;
+
+//                 // O(log N) Binary Search on vector (since 'stones' is sorted)
+//                 auto it = lower_bound(stones.begin(), stones.begin() + idx, target_pos);
+
+//                 // Check if target_pos exists in vector
+//                 if (it != stones.begin() + idx && *it == target_pos) {
+//                     int previous_idx = it - stones.begin();
+
+//                     dp[idx][steps] = dp[previous_idx][steps]     || 
+//                                      dp[previous_idx][steps - 1] || 
+//                                      dp[previous_idx][steps + 1];
 //                 }
 //             }
 //         }
 
-//         for(int steps=0; steps<=n+1; ++steps) { // FIX: Renamed 'i' to 'steps' to match body
-//             if(dp[n-1][steps]) return true;
+//         // Check if final stone index (n - 1) is reachable
+//         for (int steps = 1; steps <= n; ++steps) {
+//             if (dp[n - 1][steps]) return true;
 //         }
 
 //         return false;
 //     }
 // };
+
+
+#include <vector>
+#include <algorithm>
+using namespace std;
+
+class Solution {
+public:
+    bool canCross(vector<int>& stones) {
+        int n = stones.size();
+        if (n == 1) return true;
+        if (stones[1] != 1) return false;
+
+        // dp[i] contains ONLY the jump sizes that successfully reached stone index i
+        vector<vector<int>> dp(n);
+        dp[1].push_back(1); // Base case: reached stone 1 with jump of 1
+
+        for (int i = 1; i < n; ++i) {
+            for (int k : dp[i]) {
+                for (int step = k - 1; step <= k + 1; ++step) {
+                    if (step > 0) {
+                        int target_pos = stones[i] + step;
+
+                        // Binary search only in the remaining portion of the array
+                        auto it = lower_bound(stones.begin() + i + 1, stones.end(), target_pos);
+
+                        if (it != stones.end() && *it == target_pos) {
+                            int next_idx = it - stones.begin();
+
+                            // Avoid storing duplicate step sizes for the same stone
+                            if (dp[next_idx].empty() || dp[next_idx].back() != step) {
+                                dp[next_idx].push_back(step);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // Final stone is reachable if its jump list is not empty
+        return !dp[n - 1].empty();
+    }
+};
 
 
 
@@ -57,50 +110,46 @@
 // };
 
 
-#include <vector>
-#include <unordered_map>
-#include <unordered_set>
-using namespace std;
 
-class Solution {
-public:
-    bool canCross(vector<int>& stones) {
-        int n = stones.size();
-        if (n < 2 || stones[1] != 1) return false;
+// class Solution {
+// public:
+//     bool canCross(vector<int>& stones) {
+//         int n = stones.size();
+//         if (n < 2 || stones[1] != 1) return false;
 
-        // Bridge: Map stone position -> stone index
-        unordered_map<int, int> pos_to_idx;
-        for (int i = 0; i < n; ++i) {
-            pos_to_idx[stones[i]] = i;
-        }
+//         // Bridge: Map stone position -> stone index
+//         unordered_map<int, int> pos_to_idx;
+//         for (int i = 0; i < n; ++i) {
+//             pos_to_idx[stones[i]] = i;
+//         }
 
-        // dp[i] = set of jump sizes that can reach stone INDEX i
-        vector<unordered_set<int>> dp(n);
-        dp[1].insert(1); // Base case: reached stone index 1 with jump of 1 unit
+//         // dp[i] = set of jump sizes that can reach stone INDEX i
+//         vector<unordered_set<int>> dp(n);
+//         dp[1].insert(1); // Base case: reached stone index 1 with jump of 1 unit
 
-        for(int idx = 2; idx < n; ++idx) {
-            for(int steps = 1; steps <= idx; ++steps) {
-                int target_pos = stones[idx] - steps; // Target is a position value
+//         for(int idx = 2; idx < n; ++idx) {
+//             for(int steps = 1; steps <= idx; ++steps) {
+//                 int target_pos = stones[idx] - steps; // Target is a position value
 
-                // Check if a stone exists at target_pos
-                if(pos_to_idx.count(target_pos)) {
-                    int prev_idx = pos_to_idx[target_pos]; // Get the INDEX of that target stone
+//                 // Check if a stone exists at target_pos
+//                 if(pos_to_idx.count(target_pos)) {
+//                     int prev_idx = pos_to_idx[target_pos]; // Get the INDEX of that target stone
 
-                    // Check if stone at prev_idx was reached via (steps-1), steps, or (steps+1)
-                    if(dp[prev_idx].count(steps) || 
-                       dp[prev_idx].count(steps - 1) || 
-                       dp[prev_idx].count(steps + 1)) {
+//                     // Check if stone at prev_idx was reached via (steps-1), steps, or (steps+1)
+//                     if(dp[prev_idx].count(steps) || 
+//                        dp[prev_idx].count(steps - 1) || 
+//                        dp[prev_idx].count(steps + 1)) {
                         
-                        dp[idx].insert(steps); // Record that stone INDEX idx is reachable
-                    } 
-                }
-            }
-        }
+//                         dp[idx].insert(steps); // Record that stone INDEX idx is reachable
+//                     } 
+//                 }
+//             }
+//         }
 
-        // Check if the last stone INDEX (n - 1) was reached by any jump size
-        return !dp[n - 1].empty();
-    }
-};
+//         // Check if the last stone INDEX (n - 1) was reached by any jump size
+//         return !dp[n - 1].empty();
+//     }
+// };
 
 
 // class Solution {
