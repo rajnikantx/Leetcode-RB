@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0879-profitable-schemes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0879-profitable-schemes) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1143-longest-common-subsequence) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Sorting
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/rajnikantx/Leetcode-RB/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/rajnikantx/Leetcode-RB/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/2045-second-minimum-time-to-reach-destination) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Union-Find
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0210-course-schedule-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/rajnikantx/Leetcode-RB/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
 |  |
@@ -285,11 +288,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/2045-second-minimum-time-to-reach-destination) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/2045-second-minimum-time-to-reach-destination) |
 ## Prefix Sum
 |  |
