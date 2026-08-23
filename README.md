@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/rajnikantx/Leetcode-RB/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/rajnikantx/Leetcode-RB/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0084-largest-rectangle-in-histogram) |
+| [0135-candy](https://github.com/rajnikantx/Leetcode-RB/tree/master/0135-candy) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/rajnikantx/Leetcode-RB/tree/master/0198-house-robber) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0045-jump-game-ii) |
+| [0135-candy](https://github.com/rajnikantx/Leetcode-RB/tree/master/0135-candy) |
 | [0402-remove-k-digits](https://github.com/rajnikantx/Leetcode-RB/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajnikantx/Leetcode-RB/tree/master/0921-minimum-add-to-make-parentheses-valid) |
