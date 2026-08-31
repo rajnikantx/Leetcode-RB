@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0922-sort-array-by-parity-ii) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/rajnikantx/Leetcode-RB/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
+| [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rajnikantx/Leetcode-RB/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1143-longest-common-subsequence) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/rajnikantx/Leetcode-RB/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
+| [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0638-shopping-offers](https://github.com/rajnikantx/Leetcode-RB/tree/master/0638-shopping-offers) |
+| [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Binary Search
 |  |
