@@ -25,26 +25,61 @@
 // };
 
 
+// class Solution {
+// public:
+//     int maxDotProduct(vector<int>& nums1, vector<int>& nums2) {
+//         int m= nums1.size();
+//         int n= nums2.size();
+//         vector<vector<int>> memo(m, vector<int> (n, -1e9));
+
+//         return dfs(nums1, nums2, 0, 0, memo);
+//     }
+
+//     int dfs(vector<int>& nums1, vector<int>& nums2, int i, int j, vector<vector<int>>& memo) {
+//         if(i>=nums1.size() || j>=nums2.size()) return -1e8;
+
+//         if(memo[i][j] != -1e9) return memo[i][j];
+
+//         int take= nums1[i]*nums2[j] + max(0, dfs(nums1, nums2, i+1, j+1, memo));
+//         int option1= dfs(nums1, nums2, i+1, j, memo);
+//         int option2= dfs(nums1, nums2, i, j+1, memo);
+
+//         memo[i][j]= max({take, option1, option2});
+//         return memo[i][j];
+//     }
+// };
+
+
+
 class Solution {
 public:
     int maxDotProduct(vector<int>& nums1, vector<int>& nums2) {
         int m= nums1.size();
         int n= nums2.size();
-        vector<vector<int>> memo(m, vector<int> (n, -1e9));
+        vector<vector<int>> dp(m, vector<int> (n, -1e9));
 
-        return dfs(nums1, nums2, 0, 0, memo);
-    }
+        dp[0][0]= nums1[0]*nums2[0];
 
-    int dfs(vector<int>& nums1, vector<int>& nums2, int i, int j, vector<vector<int>>& memo) {
-        if(i>=nums1.size() || j>=nums2.size()) return -1e8;
+// Base case 2: First row (i=0) - can only skip elements from nums2
+        for(int j=1;j<n;++j) {
+            dp[0][j]= max(dp[0][j-1], nums1[0]*nums2[j]);
+        }
 
-        if(memo[i][j] != -1e9) return memo[i][j];
+        // Base case 3: First column (j=0) - can only skip elements from nums1
+        for(int i=1;i<m;++i) {
+            dp[i][0]= max(dp[i-1][0], nums1[i]*nums2[0]);
+        }
+        for(int i=1;i<m;++i) {
+            for(int j=1;j<n;++j) {
+                int skip_nums1= dp[i-1][j];
+                int skip_nums2= dp[i][j-1];
 
-        int take= nums1[i]*nums2[j] + max(0, dfs(nums1, nums2, i+1, j+1, memo));
-        int option1= dfs(nums1, nums2, i+1, j, memo);
-        int option2= dfs(nums1, nums2, i, j+1, memo);
+                int take= nums1[i]*nums2[j] + max(0, dp[i-1][j-1]);
 
-        memo[i][j]= max({take, option1, option2});
-        return memo[i][j];
+                dp[i][j]= max({skip_nums1, skip_nums2, take});
+            }
+        }
+
+        return dp[m-1][n-1];
     }
 };
