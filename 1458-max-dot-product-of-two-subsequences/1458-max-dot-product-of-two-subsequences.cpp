@@ -51,32 +51,64 @@
 
 
 
+// class Solution {
+// public:
+//     int maxDotProduct(vector<int>& nums1, vector<int>& nums2) {
+//         int m= nums1.size();
+//         int n= nums2.size();
+//         vector<vector<int>> dp(m, vector<int> (n, -1e9));
+
+//         dp[0][0]= nums1[0]*nums2[0];
+
+// // Base case 2: First row (i=0) - can only skip elements from nums2
+//         for(int j=1;j<n;++j) {
+//             dp[0][j]= max(dp[0][j-1], nums1[0]*nums2[j]);
+//         }
+
+//         // Base case 3: First column (j=0) - can only skip elements from nums1
+//         for(int i=1;i<m;++i) {
+//             dp[i][0]= max(dp[i-1][0], nums1[i]*nums2[0]);
+//         }
+//         for(int i=1;i<m;++i) {
+//             for(int j=1;j<n;++j) {
+//                 int skip_nums1= dp[i-1][j];
+//                 int skip_nums2= dp[i][j-1];
+
+//                 int take= nums1[i]*nums2[j] + max(0, dp[i-1][j-1]);
+
+//                 dp[i][j]= max({skip_nums1, skip_nums2, take});
+//             }
+//         }
+
+//         return dp[m-1][n-1];
+//     }
+// };
+
+
+
+
 class Solution {
 public:
     int maxDotProduct(vector<int>& nums1, vector<int>& nums2) {
         int m= nums1.size();
         int n= nums2.size();
-        vector<vector<int>> dp(m, vector<int> (n, -1e9));
+        vector<vector<int>> dp(m, vector<int>(n, -1e9));
 
-        dp[0][0]= nums1[0]*nums2[0];
+        for(int i=0;i<m;++i) {
+            for(int j=0;j<n;++j) {
+                int curr= nums1[i]*nums2[j];
 
-// Base case 2: First row (i=0) - can only skip elements from nums2
-        for(int j=1;j<n;++j) {
-            dp[0][j]= max(dp[0][j-1], nums1[0]*nums2[j]);
-        }
+                // 1. Take current pair (+ previous best non-negative product if available)
+                int take= curr;
+                if(i>0 && j>0) take += max(0, dp[i-1][j-1]);
 
-        // Base case 3: First column (j=0) - can only skip elements from nums1
-        for(int i=1;i<m;++i) {
-            dp[i][0]= max(dp[i-1][0], nums1[i]*nums2[0]);
-        }
-        for(int i=1;i<m;++i) {
-            for(int j=1;j<n;++j) {
-                int skip_nums1= dp[i-1][j];
-                int skip_nums2= dp[i][j-1];
+                // 2. Skip element in nums1
+                int skip_nums1= (i>0)? dp[i-1][j] : -1e9;
 
-                int take= nums1[i]*nums2[j] + max(0, dp[i-1][j-1]);
+                // 3. Skip element in nums2
+                int skip_nums2= (j>0)? dp[i][j-1] : -1e9;
 
-                dp[i][j]= max({skip_nums1, skip_nums2, take});
+                dp[i][j]= max({take, skip_nums1, skip_nums2});
             }
         }
 
