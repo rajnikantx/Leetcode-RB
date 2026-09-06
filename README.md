@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/rajnikantx/Leetcode-RB/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
+| [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/3196-maximize-total-cost-of-alternating-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
+| [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/3196-maximize-total-cost-of-alternating-subarrays) |
 ## Sorting
 |  |
 | ------- |
