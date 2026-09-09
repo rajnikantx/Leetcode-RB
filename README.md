@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0851-loud-and-rich](https://github.com/rajnikantx/Leetcode-RB/tree/master/0851-loud-and-rich) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/2045-second-minimum-time-to-reach-destination) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Graph Theory
 |  |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/2045-second-minimum-time-to-reach-destination) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Union-Find
 |  |
 | ------- |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0851-loud-and-rich](https://github.com/rajnikantx/Leetcode-RB/tree/master/0851-loud-and-rich) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -336,10 +340,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/rajnikantx/Leetcode-RB/tree/master/0802-find-eventual-safe-states) |
+| [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Tarjan's SCC Algorithm
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/rajnikantx/Leetcode-RB/tree/master/0802-find-eventual-safe-states) |
+| [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
