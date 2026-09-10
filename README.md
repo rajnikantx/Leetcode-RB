@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/rajnikantx/Leetcode-RB/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rajnikantx/Leetcode-RB/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rajnikantx/Leetcode-RB/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajnikantx/Leetcode-RB/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1143-longest-common-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rajnikantx/Leetcode-RB/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/rajnikantx/Leetcode-RB/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
 ## Heap (Priority Queue)
 |  |
@@ -257,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2045-second-minimum-time-to-reach-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/2045-second-minimum-time-to-reach-destination) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Union-Find
@@ -289,12 +293,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/rajnikantx/Leetcode-RB/tree/master/0802-find-eventual-safe-states) |
 | [0851-loud-and-rich](https://github.com/rajnikantx/Leetcode-RB/tree/master/0851-loud-and-rich) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/rajnikantx/Leetcode-RB/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0851-loud-and-rich](https://github.com/rajnikantx/Leetcode-RB/tree/master/0851-loud-and-rich) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## 0-1 Knapsack
 |  |
