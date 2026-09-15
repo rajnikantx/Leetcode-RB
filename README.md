@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/rajnikantx/Leetcode-RB/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajnikantx/Leetcode-RB/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0120-triangle](https://github.com/rajnikantx/Leetcode-RB/tree/master/0120-triangle) |
 | [0135-candy](https://github.com/rajnikantx/Leetcode-RB/tree/master/0135-candy) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0189-rotate-array) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/rajnikantx/Leetcode-RB/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/rajnikantx/Leetcode-RB/tree/master/0072-edit-distance) |
+| [0120-triangle](https://github.com/rajnikantx/Leetcode-RB/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/rajnikantx/Leetcode-RB/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
