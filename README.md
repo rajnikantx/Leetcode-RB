@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rajnikantx/Leetcode-RB/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2608-shortest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rajnikantx/Leetcode-RB/tree/master/2685-count-the-number-of-complete-components) |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/rajnikantx/Leetcode-RB/tree/master/2998-minimum-number-of-operations-to-make-x-and-y-equal) |
 ## Graph Theory
 |  |
@@ -278,11 +280,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2360-longest-cycle-in-a-graph) |
 | [2608-shortest-cycle-in-a-graph](https://github.com/rajnikantx/Leetcode-RB/tree/master/2608-shortest-cycle-in-a-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/rajnikantx/Leetcode-RB/tree/master/2685-count-the-number-of-complete-components) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rajnikantx/Leetcode-RB/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
+| [2685-count-the-number-of-complete-components](https://github.com/rajnikantx/Leetcode-RB/tree/master/2685-count-the-number-of-complete-components) |
 ## Knapsack Problem
 |  |
 | ------- |
