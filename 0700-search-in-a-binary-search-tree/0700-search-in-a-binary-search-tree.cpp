@@ -8,17 +8,13 @@
  *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
-*/
-
-
+ */
 class Solution {
 public:
     TreeNode* searchBST(TreeNode* root, int val) {
+        if(root==nullptr || root->val== val) return root;
 
-        if(root->val == val ) return root;
-        if(root->left && val < root->val) return searchBST(root->left, val);
-        if(root->right && val>root->val ) return searchBST(root->right, val);
-
-        return nullptr;
+        if(val< root->val) return searchBST(root->left, val);
+        return searchBST(root->right, val);
     }
 };
