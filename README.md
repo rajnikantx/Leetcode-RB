@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0664-strange-printer](https://github.com/rajnikantx/Leetcode-RB/tree/master/0664-strange-printer) |
 | [0746-min-cost-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0746-min-cost-climbing-stairs) |
 | [0879-profitable-schemes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0879-profitable-schemes) |
+| [0920-number-of-music-playlists](https://github.com/rajnikantx/Leetcode-RB/tree/master/0920-number-of-music-playlists) |
 | [0935-knight-dialer](https://github.com/rajnikantx/Leetcode-RB/tree/master/0935-knight-dialer) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1143-longest-common-subsequence) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0189-rotate-array) |
+| [0920-number-of-music-playlists](https://github.com/rajnikantx/Leetcode-RB/tree/master/0920-number-of-music-playlists) |
 ## Memoization
 |  |
 | ------- |
@@ -436,4 +438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/rajnikantx/Leetcode-RB/tree/master/0700-search-in-a-binary-search-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [0920-number-of-music-playlists](https://github.com/rajnikantx/Leetcode-RB/tree/master/0920-number-of-music-playlists) |
 <!---LeetCode Topics End-->
