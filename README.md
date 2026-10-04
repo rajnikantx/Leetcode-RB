@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/rajnikantx/Leetcode-RB/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
 | [0474-ones-and-zeroes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0474-ones-and-zeroes) |
+| [0514-freedom-trail](https://github.com/rajnikantx/Leetcode-RB/tree/master/0514-freedom-trail) |
 | [0518-coin-change-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0518-coin-change-ii) |
 | [0552-student-attendance-record-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0552-student-attendance-record-ii) |
 | [0638-shopping-offers](https://github.com/rajnikantx/Leetcode-RB/tree/master/0638-shopping-offers) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/rajnikantx/Leetcode-RB/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
 | [0474-ones-and-zeroes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0474-ones-and-zeroes) |
+| [0514-freedom-trail](https://github.com/rajnikantx/Leetcode-RB/tree/master/0514-freedom-trail) |
 | [0664-strange-printer](https://github.com/rajnikantx/Leetcode-RB/tree/master/0664-strange-printer) |
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
 | [0856-score-of-parentheses](https://github.com/rajnikantx/Leetcode-RB/tree/master/0856-score-of-parentheses) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/rajnikantx/Leetcode-RB/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/rajnikantx/Leetcode-RB/tree/master/0199-binary-tree-right-side-view) |
 | [0210-course-schedule-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0210-course-schedule-ii) |
+| [0514-freedom-trail](https://github.com/rajnikantx/Leetcode-RB/tree/master/0514-freedom-trail) |
 | [0543-diameter-of-binary-tree](https://github.com/rajnikantx/Leetcode-RB/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/rajnikantx/Leetcode-RB/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/rajnikantx/Leetcode-RB/tree/master/0572-subtree-of-another-tree) |
@@ -252,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/rajnikantx/Leetcode-RB/tree/master/0199-binary-tree-right-side-view) |
 | [0210-course-schedule-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
+| [0514-freedom-trail](https://github.com/rajnikantx/Leetcode-RB/tree/master/0514-freedom-trail) |
 | [0547-number-of-provinces](https://github.com/rajnikantx/Leetcode-RB/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/rajnikantx/Leetcode-RB/tree/master/0743-network-delay-time) |
