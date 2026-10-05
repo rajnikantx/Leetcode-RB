@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0935-knight-dialer](https://github.com/rajnikantx/Leetcode-RB/tree/master/0935-knight-dialer) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1143-longest-common-subsequence) |
+| [1220-count-vowels-permutation](https://github.com/rajnikantx/Leetcode-RB/tree/master/1220-count-vowels-permutation) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/rajnikantx/Leetcode-RB/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rajnikantx/Leetcode-RB/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
