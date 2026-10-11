@@ -11,19 +11,22 @@ public:
             int first = nums[i];
             unordered_set<int> unique;
 
-            for (int j = i + 1; j < n; ++j) {
+            int j = i + 1;
+
+            while (j < n) {
                 int third = nums[j];
                 int second = -(first + third);
 
                 if (unique.count(second)) {
                     ans.push_back({first, second, third});
-
-                    while (j + 1 < n && nums[j] == nums[j + 1]) {
+                    
+                    while (j + 1 < n && nums[j + 1] == nums[j]) {
                         ++j;
                     }
                 }
 
-                unique.insert(nums[j]);
+                unique.insert(third);
+                ++j;
             }
         }
 
