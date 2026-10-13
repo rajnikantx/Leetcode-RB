@@ -14,9 +14,7 @@ public:
                 rem+= k;
             }
 
-            if(mp.count(rem)) {
-                ans+= mp[rem];
-            }
+            ans+= mp[rem];
 
             mp[rem]++;
         }
