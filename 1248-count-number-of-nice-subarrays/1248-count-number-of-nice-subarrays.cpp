@@ -12,9 +12,6 @@ public:
             if(nums[i]%2 != 0) odd_count++;
             int needed= odd_count- k;
 
-            // if(mp.find(needed) != mp.end()) {
-            //     ans += mp[needed];
-            // }
             ans+= mp[needed];
 
             mp[odd_count]++;
