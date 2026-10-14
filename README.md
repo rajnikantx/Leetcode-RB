@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rajnikantx/Leetcode-RB/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/rajnikantx/Leetcode-RB/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rajnikantx/Leetcode-RB/tree/master/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rajnikantx/Leetcode-RB/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rajnikantx/Leetcode-RB/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajnikantx/Leetcode-RB/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
