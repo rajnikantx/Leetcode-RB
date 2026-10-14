@@ -16,6 +16,7 @@ public:
             if(isVowel(s[right])) {
                 vowel_count++;
             }
+            
             if(right-left+1 > k) {
                 if(isVowel(s[left])) vowel_count--;
                 left++;
