@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rajnikantx/Leetcode-RB/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rajnikantx/Leetcode-RB/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/rajnikantx/Leetcode-RB/tree/master/0072-edit-distance) |
 | [0127-word-ladder](https://github.com/rajnikantx/Leetcode-RB/tree/master/0127-word-ladder) |
+| [0242-valid-anagram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0242-valid-anagram) |
 | [0402-remove-k-digits](https://github.com/rajnikantx/Leetcode-RB/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
 | [0474-ones-and-zeroes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0474-ones-and-zeroes) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rajnikantx/Leetcode-RB/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
