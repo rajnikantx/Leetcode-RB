@@ -4,11 +4,12 @@ public:
         int n= cardPoints.size();
         int lsum= 0;
         int ans= 0;
+
         for(int i=0;i<k;++i) lsum+= cardPoints[i];
         ans= lsum;
+
         int rsum= 0;
         int rindex= n-1;
-
         for(int i=k-1;i>=0;--i) {
             lsum-= cardPoints[i];
             rsum+= cardPoints[rindex];
