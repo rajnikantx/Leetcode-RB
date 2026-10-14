@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajnikantx/Leetcode-RB/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0376-wiggle-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0376-wiggle-subsequence) |
 | [0403-frog-jump](https://github.com/rajnikantx/Leetcode-RB/tree/master/0403-frog-jump) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/rajnikantx/Leetcode-RB/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0922-sort-array-by-parity-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0922-sort-array-by-parity-ii) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rajnikantx/Leetcode-RB/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Greedy
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/rajnikantx/Leetcode-RB/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/rajnikantx/Leetcode-RB/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
@@ -168,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 ## Range Minimum/Maximum Query
@@ -212,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/rajnikantx/Leetcode-RB/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/rajnikantx/Leetcode-RB/tree/master/0560-subarray-sum-equals-k) |
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
