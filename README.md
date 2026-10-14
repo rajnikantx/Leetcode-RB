@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/rajnikantx/Leetcode-RB/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajnikantx/Leetcode-RB/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajnikantx/Leetcode-RB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rajnikantx/Leetcode-RB/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajnikantx/Leetcode-RB/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajnikantx/Leetcode-RB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rajnikantx/Leetcode-RB/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Shortest Path
 |  |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/rajnikantx/Leetcode-RB/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rajnikantx/Leetcode-RB/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajnikantx/Leetcode-RB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
 ## Kosaraju's Algorithm
