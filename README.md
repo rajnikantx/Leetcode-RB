@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/rajnikantx/Leetcode-RB/tree/master/0072-edit-distance) |
 | [0120-triangle](https://github.com/rajnikantx/Leetcode-RB/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/rajnikantx/Leetcode-RB/tree/master/0198-house-robber) |
+| [0264-ugly-number-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0264-ugly-number-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/rajnikantx/Leetcode-RB/tree/master/0322-coin-change) |
 | [0376-wiggle-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/0376-wiggle-subsequence) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0189-rotate-array) |
+| [0264-ugly-number-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0264-ugly-number-ii) |
 | [0920-number-of-music-playlists](https://github.com/rajnikantx/Leetcode-RB/tree/master/0920-number-of-music-playlists) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
 ## Memoization
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/rajnikantx/Leetcode-RB/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/rajnikantx/Leetcode-RB/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0264-ugly-number-ii) |
 | [0347-top-k-frequent-elements](https://github.com/rajnikantx/Leetcode-RB/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/rajnikantx/Leetcode-RB/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0451-sort-characters-by-frequency](https://github.com/rajnikantx/Leetcode-RB/tree/master/0451-sort-characters-by-frequency) |
