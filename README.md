@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/rajnikantx/Leetcode-RB/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajnikantx/Leetcode-RB/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1143-longest-common-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1143-longest-common-subsequence) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajnikantx/Leetcode-RB/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rajnikantx/Leetcode-RB/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Bracket Sequences
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/rajnikantx/Leetcode-RB/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajnikantx/Leetcode-RB/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
 ## Heap (Priority Queue)
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rajnikantx/Leetcode-RB/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
+| [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajnikantx/Leetcode-RB/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajnikantx/Leetcode-RB/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajnikantx/Leetcode-RB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rajnikantx/Leetcode-RB/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
