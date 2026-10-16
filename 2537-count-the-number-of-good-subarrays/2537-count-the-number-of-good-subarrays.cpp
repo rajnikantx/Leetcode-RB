@@ -12,11 +12,13 @@ public:
             freq[nums[right]]++;
 
             while(pairs>=k) {
-                ans+= (n-right);
+                // ans+= (n-right);
                 freq[nums[left]]--;
                 pairs-= freq[nums[left]];
                 left++;
             }
+
+            ans+=left;
         }
 
         return ans;
