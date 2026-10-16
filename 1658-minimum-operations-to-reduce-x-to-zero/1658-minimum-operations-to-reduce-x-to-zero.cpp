@@ -19,7 +19,7 @@ public:
         for(int right=0;right<n;++right) {
             currSum+= nums[right];
 
-            while(currSum>target && left<=right) {
+            while(currSum>target) {
                 currSum-= nums[left];
                 left++;
             }
