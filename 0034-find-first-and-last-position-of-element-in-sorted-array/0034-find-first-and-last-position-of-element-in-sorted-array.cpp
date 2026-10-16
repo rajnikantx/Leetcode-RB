@@ -1,58 +1,54 @@
 class Solution {
-  public:
-    vector<int> searchRange(vector<int>& arr, int target) {
-        int first=findFirst(arr, target);
-        int last=findLast(arr, target);
+public:
+    vector<int> searchRange(vector<int>& nums, int target) {
+        int first= firstIndex(nums, target);
+        int last= lastIndex(nums, target);
 
         return {first, last};
-
     }
 
-  private:
-    int findFirst(const vector<int>& arr, int target) {
-        int lo = 0, hi = arr.size() - 1;
-        int result = -1;
-        
-        while (lo <= hi) {
-            int mid = lo + (hi - lo) / 2;
-            if (arr[mid] == target) {
-                result = mid; 
-                hi=mid-1;
-            } else if (arr[mid] > target) {
-                hi = mid - 1;
+private:
+    int firstIndex(vector<int>& nums, int target) {
+        int n= nums.size();
+        int left= 0;
+        int right= n-1;
+
+        int ans= -1;
+        while(left<= right) {
+            int mid= left+(right- left)/2;
+
+            if(nums[mid]< target) {
+                left= mid+1;
+            } else if(nums[mid]> target) {
+                right= mid-1;
             } else {
-                lo = mid + 1;
+                ans= mid;
+                right= mid-1;
             }
         }
-        return result;
+
+        return ans;
     }
 
-    int findLast(const vector<int>& arr, int target) {
-        int lo = 0, hi = arr.size() - 1;
-        int result = -1;
-        
-        while (lo <= hi) {
-            int mid = lo + (hi - lo) / 2;
-            if (arr[mid] == target) {
-                result = mid;
-                lo = mid + 1;
-            } else if (arr[mid] > target) {
-                hi = mid - 1;
+    int lastIndex(vector<int>& nums, int target) {
+        int n= nums.size();
+        int left= 0;
+        int right= n-1;
+
+        int ans= -1;
+        while(left<= right) {
+            int mid= left+(right-left)/2;
+
+            if(nums[mid]> target) {
+                right= mid-1;
+            } else if(nums[mid]< target) {
+                left= mid+1;
             } else {
-                lo = mid + 1;
+                ans= mid;
+                left= mid+1;
             }
         }
-        return result;
+
+        return ans;
     }
 };
-
-/*
-APPROACHES:-
-a. binary search: T= O(log(n)), S= O(1)
-*/
-
-/*
-METHODS:-
-a. Core Idea: You check for an exact match immediately, save the index, and aggressively shrink the window to find earlier duplicates.
-b. You don't look for exact matches inside the loop. Instead, you use boundaries to squeeze the pointers together until they trap the first possible location, getting the result at the end.
-*/
