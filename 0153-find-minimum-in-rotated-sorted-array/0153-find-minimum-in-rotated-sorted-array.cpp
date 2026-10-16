@@ -8,7 +8,7 @@ public:
         while(lo<hi) {
             int mid= lo+(hi-lo)/2;
 
-            if(nums[mid]<= nums[hi]) {
+            if(nums[mid]<= nums[n-1]) {
                 hi= mid;
             } else {
                 lo= mid+1;
