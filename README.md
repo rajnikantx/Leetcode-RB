@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rajnikantx/Leetcode-RB/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
 | [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/3196-maximize-total-cost-of-alternating-subarrays) |
 ## Two Pointers
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/1248-count-number-of-nice-subarrays) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/rajnikantx/Leetcode-RB/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
 ## Heap (Priority Queue)
 |  |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajnikantx/Leetcode-RB/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajnikantx/Leetcode-RB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rajnikantx/Leetcode-RB/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2537-count-the-number-of-good-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/2537-count-the-number-of-good-subarrays) |
 ## Shortest Path
 |  |
 | ------- |
