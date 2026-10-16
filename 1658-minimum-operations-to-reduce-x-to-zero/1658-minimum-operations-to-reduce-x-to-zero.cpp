@@ -9,8 +9,8 @@ public:
 
         int target = total_sum - x;
 
-        if (target < 0) return -1;
-        if (target == 0) return n;
+        // if (target < 0) return -1;
+        // if (target == 0) return n;
         
         int left= 0;
         int currSum= 0;
