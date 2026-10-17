@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajnikantx/Leetcode-RB/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajnikantx/Leetcode-RB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/rajnikantx/Leetcode-RB/tree/master/1458-max-dot-product-of-two-subsequences) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rajnikantx/Leetcode-RB/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1575-count-all-possible-routes](https://github.com/rajnikantx/Leetcode-RB/tree/master/1575-count-all-possible-routes) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/rajnikantx/Leetcode-RB/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1027-longest-arithmetic-subsequence](https://github.com/rajnikantx/Leetcode-RB/tree/master/1027-longest-arithmetic-subsequence) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rajnikantx/Leetcode-RB/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
