@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/rajnikantx/Leetcode-RB/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/rajnikantx/Leetcode-RB/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0189-rotate-array) |
 | [0264-ugly-number-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0264-ugly-number-ii) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/rajnikantx/Leetcode-RB/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajnikantx/Leetcode-RB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -541,4 +543,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/0852-peak-index-in-a-mountain-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rajnikantx/Leetcode-RB/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
