@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/rajnikantx/Leetcode-RB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rajnikantx/Leetcode-RB/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/rajnikantx/Leetcode-RB/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2848-points-that-intersect-with-cars](https://github.com/rajnikantx/Leetcode-RB/tree/master/2848-points-that-intersect-with-cars) |
 | [3196-maximize-total-cost-of-alternating-subarrays](https://github.com/rajnikantx/Leetcode-RB/tree/master/3196-maximize-total-cost-of-alternating-subarrays) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rajnikantx/Leetcode-RB/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/rajnikantx/Leetcode-RB/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/rajnikantx/Leetcode-RB/tree/master/0721-accounts-merge) |
 | [0922-sort-array-by-parity-ii](https://github.com/rajnikantx/Leetcode-RB/tree/master/0922-sort-array-by-parity-ii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/rajnikantx/Leetcode-RB/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Stack
 |  |
 | ------- |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rajnikantx/Leetcode-RB/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajnikantx/Leetcode-RB/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2439-minimize-maximum-of-array](https://github.com/rajnikantx/Leetcode-RB/tree/master/2439-minimize-maximum-of-array) |
+| [2517-maximum-tastiness-of-candy-basket](https://github.com/rajnikantx/Leetcode-RB/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
