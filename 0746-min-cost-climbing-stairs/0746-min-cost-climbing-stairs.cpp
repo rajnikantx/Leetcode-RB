@@ -2,16 +2,14 @@ class Solution {
 public:
     int minCostClimbingStairs(vector<int>& cost) {
         int n= cost.size();
-        vector<int> memo(n, -1);
+        vector<int> dp(n, 1e9);
 
-        return min(dfs(cost, 0, memo), dfs(cost, 1, memo));
-    }
+        dp[0]= cost[0];
+        dp[1]= cost[1];
+        for(int i=2;i<n;++i) {
+            dp[i]= cost[i] + min(dp[i-1], dp[i-2]);
+        }
 
-    int  dfs(vector<int>& cost, int idx, vector<int>& memo) {
-        if(idx >= cost.size()) return 0;
-
-        if(memo[idx] != -1) return memo[idx];
-
-        return memo[idx]= cost[idx] + min(dfs(cost, idx+1, memo), dfs(cost, idx+2, memo));
+        return min(dp[n-1], dp[n-2]);
     }
 };
