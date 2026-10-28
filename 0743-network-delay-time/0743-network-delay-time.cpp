@@ -35,7 +35,7 @@ public:
 
             // Loop over graph[node], not times[node]
             for(auto [edge_weight, neighbor] : graph[node]) {
-                int updated_dist = weight + edge_weight;
+                int updated_dist = dist[node] + edge_weight;
                 
                 // Relaxation step: update distance if shorter path found
                 if(updated_dist < dist[neighbor]) {
