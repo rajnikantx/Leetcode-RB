@@ -1,30 +1,33 @@
-#include <vector>
-
-using namespace std;
-
 class Solution {
 public:
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
         int startColor = image[sr][sc];
-        
-        if(startColor != color) {
-            dfs(image, sr, sc, color, startColor);
+        if(startColor == color) return image;
+
+        int rows= image.size();
+        int cols= image[0].size();
+
+        vector<pair<int, int>> steps= {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
+
+        queue<pair<int, int>> q;
+        q.push({sr, sc});
+        image[sr][sc]= color;
+
+        while(!q.empty()) {
+            auto [r, c]= q.front();
+            q.pop();
+            
+            for(auto [dr, dc]: steps) {
+                int nr= r+ dr;
+                int nc= c+ dc;
+
+                if (nr >= 0 && nr < rows && nc >= 0 && nc < cols && image[nr][nc] == startColor) {
+                    image[nr][nc] = color;
+                    q.push({nr, nc});
+                }
+            }
         }
 
         return image;
-    }
-
-    void dfs(vector<vector<int>>& image, int sr, int sc, int color, int startColor) {
-        if(sr < 0 || sr >= image.size()) return;
-        if(sc < 0 || sc >= image[0].size()) return;
-
-        if(image[sr][sc] == startColor) {
-            image[sr][sc] = color;
-
-            dfs(image, sr + 1, sc, color, startColor);
-            dfs(image, sr - 1, sc, color, startColor);
-            dfs(image, sr, sc + 1, color, startColor);
-            dfs(image, sr, sc - 1, color, startColor);
-        }
     }
 };
