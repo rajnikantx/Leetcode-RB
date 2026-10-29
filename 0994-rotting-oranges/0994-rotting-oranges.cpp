@@ -23,7 +23,6 @@ public:
 
         while(!q.empty() && fresh_oranges> 0) {
             int queue_size= q.size();
-            minutes++;
             
             for(int i=0;i<queue_size;++i) {
                 auto [r, c]= q.front();
@@ -40,6 +39,8 @@ public:
                     }
                 }
             }
+
+            if(!q.empty()) minutes++;
         }
 
         return fresh_oranges == 0 ? minutes : -1;
