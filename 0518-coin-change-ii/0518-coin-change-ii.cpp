@@ -2,19 +2,27 @@ class Solution {
 public:
     int change(int amount, vector<int>& coins) {
         int n= coins.size();
-        if(amount == 0) return 1;
+        vector<vector<unsigned long long>> dp(n, vector<unsigned long long>(amount+1, 0));
 
-        vector<vector<int>> memo(amount+1, vector<int> (n, -1));
+        for(int i=0;i<n;++i) {
+            dp[i][0]= 1;
+        }
 
-        return dfs(amount, 0, coins, memo);
-    }
+        for(int i=0;i<n;++i) {
+            for(int j=1;j<amount+1;++j) {
+                unsigned long long exclude= 0;
+                if(i> 0) {
+                    exclude= dp[i-1][j];
+                }
 
-    int dfs(int amount_left, int idx, vector<int>& coins, vector<vector<int>>& memo) {
-        if(idx>= coins.size() || amount_left<0) return 0;
-        if(amount_left == 0) return 1;
+                unsigned long long include = 0;
+                if (j - coins[i] >= 0) {
+                    include = dp[i][j - coins[i]];
+                }
+                dp[i][j] = include + exclude;
+            }
+        }
 
-        if(memo[amount_left][idx] != -1) return memo[amount_left][idx];
-        return memo[amount_left][idx] = dfs(amount_left - coins[idx], idx, coins, memo) + dfs(amount_left, idx + 1, coins, memo); 
-
+        return dp[n-1][amount];
     }
 };
